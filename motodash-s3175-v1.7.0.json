@@ -1,0 +1,9 @@
+{
+  "version": "1.7.0",
+  "hwVariant": "motodash-s3175",
+  "file": "motodash-s3175-v1.7.0.bin",
+  "size": 1429232,
+  "md5": "b38ffebf4266f5561aec5cd7dd7134c5",
+  "minAppVersion": "1.3.0",
+  "releaseNotes": "Se añade tiempo de inactividad de 10 mins antes de apagar el dispositivo"
+}
