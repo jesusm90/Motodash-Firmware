@@ -1,0 +1,9 @@
+{
+  "version": "1.8.0",
+  "hwVariant": "motodash-s3175",
+  "file": "motodash-s3175-v1.8.0.bin",
+  "size": 1512144,
+  "md5": "f6c1c7da2826efd8a7574c489bcb9656",
+  "minAppVersion": "1.4.0",
+  "releaseNotes": "Se modifica la visualización del ETA"
+}
